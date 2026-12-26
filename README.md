@@ -1,5 +1,13 @@
 # Customer Purchase Analysis
 
+<p align="center">
+  <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/customer_purchase_analysis-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/customer_purchase_analysis-light.svg" />
+      <img alt="customer_purchase_analysis — adaptive editorial SVG plate" src="./assets/customer_purchase_analysis-light.svg" width="100%" />
+    </picture>
+</p>
+
 ## **Objective**
 This project aims to analyze customer purchase data to derive insights, perform predictive modeling, and visualize trends. The workflow includes data ingestion, cleaning, exploratory data analysis (EDA), regression modeling, and exporting aggregated data for visualization in Power BI.
 
